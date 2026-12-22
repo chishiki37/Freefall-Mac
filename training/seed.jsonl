@@ -1,0 +1,47 @@
+{"request": "Open Safari.", "app": "Finder", "lines": ["open \"Safari\""]}
+{"request": "Open the ChatGPT app", "app": "Google Chrome", "lines": ["open \"ChatGPT\""]}
+{"request": "Go to YouTube.", "app": "Google Chrome", "lines": ["open \"https://www.youtube.com\""]}
+{"request": "Play Mr. Brightside on YouTube", "app": "Google Chrome", "lines": ["open \"https://www.youtube.com/results?search_query=Mr.+Brightside\""]}
+{"request": "Find Lex Fridman on YouTube", "app": "Google Chrome", "lines": ["open \"https://www.youtube.com/results?search_query=Lex+Fridman\""]}
+{"request": "search youtube for lofi beats", "app": "Safari", "lines": ["open \"https://www.youtube.com/results?search_query=lofi+beats\""]}
+{"request": "Google the weather in Lisbon", "app": "Google Chrome", "lines": ["open \"https://www.google.com/search?q=the+weather+in+Lisbon\""]}
+{"request": "search the web for DGX Spark review", "app": "Safari", "lines": ["open \"https://www.google.com/search?q=DGX+Spark+review\""]}
+{"request": "look up Anya Sorensen on Google", "app": "Google Chrome", "lines": ["open \"https://www.google.com/search?q=Anya+Sorensen\""]}
+{"request": "Open a new tab", "app": "Google Chrome", "lines": ["press cmd+t"]}
+{"request": "close this tab", "app": "Google Chrome", "lines": ["press cmd+w"]}
+{"request": "reopen the tab I just closed", "app": "Google Chrome", "lines": ["press cmd+shift+t"]}
+{"request": "go back", "app": "Safari", "lines": ["press cmd+["]}
+{"request": "refresh the page", "app": "Google Chrome", "lines": ["press cmd+r"]}
+{"request": "new window", "app": "Safari", "lines": ["press cmd+n"]}
+{"request": "open a new incognito window", "app": "Google Chrome", "lines": ["press cmd+shift+n"]}
+{"request": "zoom in", "app": "Google Chrome", "lines": ["press cmd+="]}
+{"request": "find on this page", "app": "Safari", "lines": ["press cmd+f"]}
+{"request": "copy that", "app": "Notes", "lines": ["press cmd+c"]}
+{"request": "paste", "app": "Notes", "lines": ["press cmd+v"]}
+{"request": "undo that", "app": "Pages", "lines": ["press cmd+z"]}
+{"request": "save this", "app": "TextEdit", "lines": ["press cmd+s"]}
+{"request": "select everything", "app": "Notes", "lines": ["press cmd+a"]}
+{"request": "quit Safari", "app": "Safari", "lines": ["open \"Safari\"", "wait 700", "press cmd+q"]}
+{"request": "minimize this window", "app": "Finder", "lines": ["press cmd+m"]}
+{"request": "open Spotlight", "app": "Finder", "lines": ["press cmd+space"]}
+{"request": "show mission control", "app": "Finder", "lines": ["press control+up"]}
+{"request": "go to the next desktop", "app": "Finder", "lines": ["press control+right"]}
+{"request": "swipe left", "app": "Safari", "lines": ["press control+right"]}
+{"request": "switch apps", "app": "Google Chrome", "lines": ["press cmd+tab"]}
+{"request": "take a screenshot", "app": "Finder", "lines": ["press cmd+shift+3"]}
+{"request": "open my downloads folder", "app": "Finder", "lines": ["open \"~/Downloads\""]}
+{"request": "open system settings", "app": "Finder", "lines": ["open \"System Settings\""]}
+{"request": "make a new note", "app": "Notes", "lines": ["press cmd+n"]}
+{"request": "new folder", "app": "Finder", "lines": ["press cmd+shift+n"]}
+{"request": "open gmail", "app": "Google Chrome", "lines": ["open \"https://mail.google.com\""]}
+{"request": "open safari and go to github.com", "app": "Finder", "lines": ["open \"Safari\"", "wait 700", "open \"https://github.com\""]}
+{"request": "ask ChatGPT what the capital of Peru is", "app": "Google Chrome", "lines": ["open \"ChatGPT\""]}
+{"request": "write hello world in Notes", "app": "Safari", "lines": ["open \"Notes\""]}
+{"request": "mute", "app": "Music", "lines": ["press mute"]}
+{"request": "lock the screen", "app": "Finder", "lines": ["press control+cmd+q"]}
+{"request": "Speed I think.", "app": "Google Chrome", "lines": []}
+{"request": "Ha ha ha.", "app": "Google Chrome", "lines": []}
+{"request": "People say it.", "app": "Safari", "lines": []}
+{"request": "and that's why the market moved the way it did yesterday", "app": "Google Chrome", "lines": []}
+{"request": "so anyway I was telling him about the trip", "app": "Notes", "lines": []}
+{"request": "thanks", "app": "Safari", "lines": []}
